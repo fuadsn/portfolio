@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Terminal theme - Black background, white text */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 3%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 5%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 120 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 10%;
+    --ring: 0 0% 100%;
+
+    --radius: 0.125rem;
+
+    /* Terminal colors */
+    --terminal-green: 120 100% 50%;
+    --terminal-cursor: 0 0% 100%;
+    --terminal-dim: 0 0% 40%;
+    
+    /* Font weights for Inter */
+    --font-inter-extralight: 200;
+    --font-inter-light: 300;
+    --font-inter-normal: 400;
+    --font-inter-medium: 500;
+
+    /* Animations */
+    --transition-smooth: all 0.2s ease-out;
+    --cursor-blink: blink 1s infinite;
+  }
+
+  .dark {
+    /* Use same values for consistency in terminal theme */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 3%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 5%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 120 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 0 0% 10%;
+    --ring: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Terminal cursor animation */
+  .terminal-cursor::after {
+    content: '_';
+    display: inline-block;
+    animation: var(--cursor-blink);
+    color: hsl(var(--terminal-green));
+  }
+
+  @keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+  }
+
+  /* Terminal effects */
+  .terminal-border {
+    border: 1px solid hsl(var(--border));
+  }
+
+  .terminal-prompt::before {
+    content: '$ ';
+    color: hsl(var(--terminal-green));
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
