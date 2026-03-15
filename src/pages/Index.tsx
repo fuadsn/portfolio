@@ -38,7 +38,7 @@ const Index = () => {
         Now solving problems with whatever I can get my hands on. Javascript, Python, Flutter and more.
       </p>
       <p className="text-lg mt-8">
-        I think the most things people are stupid but that doesn't mean they're wrong. So build whatever the fuck you want and let them be stupid.
+        Most things people do are stupid but that doesn't mean they're wrong. So build whatever the fuck you want and let them be stupid.
       </p>
       <p className="text-lg mt-12 italic opacity-60">
         "The ability to learn and willingness to adapt" - <br />
