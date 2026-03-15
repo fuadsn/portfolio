@@ -54,3 +54,92 @@
     overflow-x: hidden;
   }
 }
+
+/* Markdown prose styles for blog posts */
+.prose {
+  @apply text-foreground leading-relaxed;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  @apply text-foreground font-normal mt-8 mb-4;
+}
+
+.prose h1 {
+  @apply text-3xl;
+}
+
+.prose h2 {
+  @apply text-2xl;
+}
+
+.prose h3 {
+  @apply text-xl;
+}
+
+.prose p {
+  @apply text-base mb-4 opacity-80;
+}
+
+.prose a {
+  @apply underline;
+}
+
+.prose ul,
+.prose ol {
+  @apply mb-4 pl-6 opacity-80;
+}
+
+.prose ul {
+  @apply list-disc;
+}
+
+.prose ol {
+  @apply list-decimal;
+}
+
+.prose li {
+  @apply mb-1;
+}
+
+.prose blockquote {
+  @apply border-l-2 border-foreground/20 pl-4 my-4 italic opacity-60;
+}
+
+.prose code {
+  @apply bg-secondary px-1.5 py-0.5 rounded text-sm;
+}
+
+.prose pre {
+  @apply bg-secondary rounded-lg p-4 my-4 overflow-x-auto;
+}
+
+.prose pre code {
+  @apply bg-transparent p-0 rounded-none text-sm leading-relaxed;
+}
+
+.prose hr {
+  @apply border-foreground/10 my-8;
+}
+
+.prose img {
+  @apply rounded-lg my-4;
+}
+
+.prose strong {
+  @apply font-bold;
+}
+
+.prose table {
+  @apply w-full my-4 text-sm;
+}
+
+.prose th {
+  @apply text-left p-2 border-b border-foreground/20 opacity-60;
+}
+
+.prose td {
+  @apply p-2 border-b border-foreground/10;
+}
