@@ -19,11 +19,7 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				'inter': ['Inter', 'sans-serif'],
-				'mono': ['JetBrains Mono', 'monospace'],
-			},
-			fontWeight: {
-				'extralight': '200',
+				'wumpus': ['Wumpus Mono', 'monospace'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
@@ -59,11 +55,6 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				terminal: {
-					green: 'hsl(var(--terminal-green))',
-					cursor: 'hsl(var(--terminal-cursor))',
-					dim: 'hsl(var(--terminal-dim))',
-				}
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -94,5 +85,5 @@ export default {
 			}
 		}
 	},
-	plugins: [require("tailwindcss-animate")],
+	plugins: [],
 } satisfies Config;

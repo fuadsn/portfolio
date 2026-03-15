@@ -1,26 +1,40 @@
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Skills from "@/components/Skills";
-import Projects from "@/components/Projects";
-import Contact from "@/components/Contact";
-
 const Index = () => {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Contact />
+    <main className="min-h-screen bg-background text-foreground max-w-2xl mx-auto px-6 py-16 opacity-80">
+      <h1 className="text-4xl">Fuad Sanin</h1>
+      <span className="flex justify-between mt-2">
+        <p className="text-lg">Software Engineer</p>
+        <p className="text-lg">
+          Currently{" "}
+          <a
+            href="https://hoomans.co"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @Hoomans.co
+          </a>
+        </p>
+      </span>
+      <p className="text-md mt-1">Kochi, Kerala</p>
+      <img
+        src="/cat-paris.gif"
+        alt="Cat in Paris rain"
+        className="w-full mt-8 rounded-xl object-cover h-44 grayscale hover:grayscale-0 transition-all duration-300"
+      />
+      <p className="text-lg mt-8">
+        Wanted to build things. Didn't know how, so I learned.
+      </p>
       
-      {/* Footer */}
-      <footer className="border-t border-border py-8">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <p className="font-mono text-terminal-dim text-sm">
-            Built with love Fuad and Lovable(mostly lovable)
-          </p>
-        </div>
-      </footer>
+      <p className="text-lg mt-8">
+        Now solving problems with whatever I can get my hands on. Javascript, Python, Flutter and more.
+      </p>
+      <p className="text-lg mt-8">
+        I think the most things people are stupid but that doesn't mean they're wrong. So build whatever the fuck you want and let them be stupid.
+      </p>
+      <p className="text-lg mt-12 italic opacity-60">
+        "The ability to learn and willingness to adapt" - <br />
+        sum random aah guy
+      </p>
     </main>
   );
 };
