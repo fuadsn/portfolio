@@ -15,7 +15,16 @@ const Index = () => {
           </a>
         </p>
       </span>
-      <p className="text-md mt-1">Kochi, Kerala</p>
+      <div className="flex justify-between mt-1">
+        <p className="text-md">Kochi, Kerala</p>
+        <span className="flex gap-4 text-md underline">
+          <a href="/work">Work</a>
+          <a href="/blog">Blog</a>
+          <span className="opacity-30">|</span>
+          <a href="https://github.com/fuadsn" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:fuadsanin2665@gmail.com">Email</a>
+        </span>
+      </div>
       <img
         src="/cat-paris.gif"
         alt="Cat in Paris rain"
