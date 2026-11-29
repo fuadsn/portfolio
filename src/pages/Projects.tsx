@@ -7,10 +7,10 @@ export default function Projects() {
       <main className="inner projects-main" id="main">
         <h1 className="outline-title">Projects</h1>
         <dl className="project-list">
-          <div><dt><a href="https://github.com/fuadsn/calico">Calico</a></dt><dd>Uses an Android camera to count workout reps offline.</dd></div>
-          <div><dt><a href="https://github.com/fuadsn/munshi">Munshi</a></dt><dd>Records shop credit by voice in Hindi, Hinglish, or English.</dd></div>
           <div><dt><a href="https://github.com/fuadsn/archeologist">Archeologist</a></dt><dd>Shows how a function changed across Git commits.</dd></div>
+          <div><dt><a href="https://github.com/fuadsn/metis">Metis</a></dt><dd>Finds recurring problems in online discussions and links to the evidence.</dd></div>
           <div><dt><a href="https://github.com/fuadsn/athena">Athena</a></dt><dd>Checks trial requests against policies in a knowledge graph.</dd></div>
+          <div><dt><a href="https://github.com/fuadsn/calico">Calico</a></dt><dd>Uses an Android camera to count workout reps offline.</dd></div>
         </dl>
         <p className="more-projects"><a href="https://github.com/fuadsn?tab=repositories">More on GitHub</a></p>
         <section className="toolkit">
