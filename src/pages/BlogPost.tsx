@@ -24,7 +24,10 @@ export default function BlogPost() {
             <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.content}</ReactMarkdown>
           </div>
         </article>
-        <p className="back"><Link to="/blog">Back to blog</Link></p>
+        <div className="back essay-links">
+          <Link to="/blog">Back to blog</Link>
+          <a href={`/blog-covers/${post.slug}/story.jpg`} download={`${post.slug}-story.jpg`}>Save Story cover</a>
+        </div>
       </main>
       <BlogAlbumCredit />
     </SitePage>

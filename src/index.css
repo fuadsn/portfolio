@@ -249,6 +249,7 @@ h1, h2, p, ul, dl, dd { margin: 0; }
 .article-prose h2 { margin: 1.9em 0 .7em; }
 .article-prose blockquote { padding-left: 1.2rem; margin: 2rem 0; border-left: 2px solid #947089; color: var(--secondary); }
 .back { margin-top: 2.5rem; }
+.essay-links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; }
 @media (max-width: 920px) {
   :root { --inset: 8vw; }
   .projects-main { max-width: 61vw; }
