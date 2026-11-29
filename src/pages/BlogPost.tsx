@@ -1,7 +1,7 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import SitePage, { PaintingCredit } from "@/components/SitePage";
+import SitePage, { BlogAlbumCredit } from "@/components/SitePage";
 import { formatPostDate, getPostBySlug } from "@/lib/blog";
 
 export default function BlogPost() {
@@ -26,7 +26,7 @@ export default function BlogPost() {
         </article>
         <p className="back"><Link to="/blog">Back to blog</Link></p>
       </main>
-      <PaintingCredit />
+      <BlogAlbumCredit />
     </SitePage>
   );
 }

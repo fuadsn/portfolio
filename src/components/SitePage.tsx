@@ -6,7 +6,7 @@ type Section = "home" | "work" | "blog";
 const themeColors: Record<Section, string> = {
   home: "#82aab0",
   work: "#40589e",
-  blog: "#504975",
+  blog: "#c5afcd",
 };
 
 const sections: Section[] = ["home", "work", "blog"];
@@ -62,11 +62,11 @@ export default function SitePage({ section, title, children, post = false }: Sit
   );
 }
 
-export function PaintingCredit() {
+export function BlogAlbumCredit() {
   return (
     <footer className="art-credit">
-      <a href="https://artsandculture.google.com/asset/waterloo-bridge-sunlight-effect-claude-monet/cAFOLUd_F83fWw?hl=en">
-        Artwork: Waterloo Bridge, Sunlight Effect <span className="artist">— Claude Monet</span>
+      <a href="https://washedout.bandcamp.com/album/life-of-leisure">
+        Album cover: Life of Leisure <span className="artist">— Washed Out</span>
       </a>
     </footer>
   );

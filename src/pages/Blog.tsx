@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import SitePage, { PaintingCredit } from "@/components/SitePage";
+import SitePage, { BlogAlbumCredit } from "@/components/SitePage";
 import { formatPostDate, getAllPosts } from "@/lib/blog";
 
 export default function Blog() {
@@ -18,7 +18,7 @@ export default function Blog() {
           </article>
         ))}
       </main>
-      <PaintingCredit />
+      <BlogAlbumCredit />
     </SitePage>
   );
 }
