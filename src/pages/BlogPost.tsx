@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { inject, pageview } from "@vercel/analytics";
 import { Link, Navigate, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -7,6 +9,15 @@ import { formatPostDate, getPostBySlug } from "@/lib/blog";
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
   const post = slug && getPostBySlug(slug);
+
+  const publishedSlug = post && post.slug;
+
+  useEffect(() => {
+    if (!import.meta.env.PROD || !publishedSlug) return;
+    const path = "/blog/" + encodeURIComponent(publishedSlug) + "/";
+    inject({ disableAutoTrack: true });
+    pageview({ path, route: path });
+  }, [publishedSlug]);
 
   if (!post) return <Navigate to="/blog" replace />;
 
