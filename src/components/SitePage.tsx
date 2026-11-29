@@ -1,15 +1,15 @@
 import { useLayoutEffect, type ReactNode } from "react";
 import { NavLink } from "react-router-dom";
 
-type Section = "home" | "work" | "blog";
+type Section = "home" | "projects" | "blog";
 
 const themeColors: Record<Section, string> = {
   home: "#82aab0",
-  work: "#40589e",
+  projects: "#40589e",
   blog: "#a9b693",
 };
 
-const sections: Section[] = ["home", "work", "blog"];
+const sections: Section[] = ["home", "projects", "blog"];
 
 type SitePageProps = {
   section: Section;
