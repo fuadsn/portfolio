@@ -204,17 +204,28 @@ h1, h2, p, ul, dl, dd { margin: 0; }
 }
 .blog .page::before {
   content: '';
-  position: fixed;
-  inset: 12svh 0 0 auto;
-  width: min(79vw, 118svh);
+  position: absolute;
+  inset: 0;
   z-index: -2;
   pointer-events: none;
-  background: url('/assets/valtari.webp') center 35% / cover no-repeat;
-  mask-image: linear-gradient(to right, transparent, black 44%),
-              linear-gradient(to bottom, transparent, black 28%);
-  mask-composite: intersect;
+  /* Keep the ship above the lower third, including on ultrawide displays. */
+  background: url('/assets/valtari.webp') center min(0px, calc(68svh - 43vw)) / cover no-repeat;
 }
-.blog.post .page::before { opacity: .19; }
+.blog .page::after { content: none; }
+.blog:not(.post) .art-credit {
+  color: #fff7e3;
+  text-shadow: 0 1px 2px #243827, 0 0 2px #243827;
+}
+.blog:not(.post) .art-credit a:hover {
+  color: inherit;
+}
+.blog.post .page::before { position: fixed; opacity: .19; }
+@media (orientation: portrait) {
+  .blog .page::before {
+    background-size: auto 140svh;
+    background-position: 38% top;
+  }
+}
 .empty-blog { font-size: var(--body-size); }
 .blog-main { max-width: min(40rem, 53vw); }
 .entry { margin-top: clamp(1rem, 2vw, 2.2rem); }
@@ -271,13 +282,6 @@ h1, h2, p, ul, dl, dd { margin: 0; }
   .skills dt, .skills dd { display: inline; }
   .skills dt::after { content: ": "; }
   .blog-main { max-width: 33rem; }
-  .blog .page::before {
-    inset: auto 0 max(1.5rem, 6svh);
-    width: 100%;
-    height: min(69svh, 125vw);
-    background-position: 50% 43%;
-    mask-image: linear-gradient(to bottom, transparent, black 24% 61%, transparent 94%);
-  }
   .essay { width: auto; line-height: 1.8; }
 }
 @media (min-width: 661px) and (max-height: 780px) {
