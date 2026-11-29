@@ -38,10 +38,10 @@ body {
   --accent: #ffd3c4;
 }
 .blog {
-  --ground: #c5afcd;
+  --ground: #a9b693;
   --ink: #30253d;
   --secondary: #3e2b48;
-  --outline: #604368;
+  --outline: #51405b;
   --accent: #593760;
 }
 .page {
@@ -209,7 +209,7 @@ h1, h2, p, ul, dl, dd { margin: 0; }
   width: min(79vw, 118svh);
   z-index: -2;
   pointer-events: none;
-  background: url('/assets/life-of-leisure.webp') center 46% / cover no-repeat;
+  background: url('/assets/valtari.webp') center 35% / cover no-repeat;
   mask-image: linear-gradient(to right, transparent, black 44%),
               linear-gradient(to bottom, transparent, black 28%);
   mask-composite: intersect;
@@ -275,7 +275,7 @@ h1, h2, p, ul, dl, dd { margin: 0; }
     inset: auto 0 max(1.5rem, 6svh);
     width: 100%;
     height: min(69svh, 125vw);
-    background-position: 51% center;
+    background-position: 50% 43%;
     mask-image: linear-gradient(to bottom, transparent, black 24% 61%, transparent 94%);
   }
   .essay { width: auto; line-height: 1.8; }

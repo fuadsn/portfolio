@@ -6,7 +6,7 @@ type Section = "home" | "work" | "blog";
 const themeColors: Record<Section, string> = {
   home: "#82aab0",
   work: "#40589e",
-  blog: "#c5afcd",
+  blog: "#a9b693",
 };
 
 const sections: Section[] = ["home", "work", "blog"];
@@ -65,8 +65,8 @@ export default function SitePage({ section, title, children, post = false }: Sit
 export function BlogAlbumCredit() {
   return (
     <footer className="art-credit">
-      <a href="https://washedout.bandcamp.com/album/life-of-leisure">
-        Album cover: Life of Leisure <span className="artist">— Washed Out</span>
+      <a href="https://sigurros.com/music/valtari/">
+        Album cover: Valtari <span className="artist">— Sigur Rós</span>
       </a>
     </footer>
   );
