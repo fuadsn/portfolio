@@ -8,7 +8,7 @@ I am a programmer. It’s a convenient answer to a surprisingly difficult questi
 
 It gives you a direction. You know what you’re good at, what to learn next, and what progress looks like. The future feels a little less uncertain.
 
-In *Being and Nothingness*, Sartre writes about a café waiter who plays his part so carefully that he seems to treat the job as his whole identity. Sartre’s point is that a person is more than their job. Our work and our past shape us, but we still have choices about who we become. Treating ourselves as nothing more than our role is one form of what he calls “bad faith.”
+In [*Being and Nothingness*](https://jalexine.github.io/assets/badfaith.pdf#page=9), Sartre writes about a café waiter who plays his part so carefully that he seems to treat the job as his whole identity. Sartre’s point is that a person is more than their job. Our work and our past shape us, but we still have choices about who we become. Treating ourselves as nothing more than our role is one form of what he calls “bad faith.”
 
 What interests me is how comforting that certainty can be.
 
